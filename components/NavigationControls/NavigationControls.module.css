@@ -1,0 +1,116 @@
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 16px);
+  padding: clamp(10px, 2vh, 20px);
+  background: #1a1a1a;
+  border-top: 1px solid #2a2a2a;
+  flex-shrink: 0;
+}
+
+.btn {
+  width: clamp(40px, 6vh, 64px);
+  height: clamp(40px, 6vh, 64px);
+  border-radius: 50%;
+  background: #e8003d;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btn:not(:disabled):hover {
+  background: #c00032;
+}
+
+.btn svg {
+  width: clamp(16px, 2.5vh, 28px);
+  height: clamp(16px, 2.5vh, 28px);
+}
+
+.btnPlay {
+  width: clamp(40px, 6vh, 64px);
+  height: clamp(40px, 6vh, 64px);
+  border-radius: 50%;
+  background: #e8003d;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.btnPlay:hover {
+  background: #c00032;
+}
+
+.btnPlay svg {
+  width: clamp(16px, 2.5vh, 28px);
+  height: clamp(16px, 2.5vh, 28px);
+}
+
+.btnNext {
+  display: flex;
+  align-items: center;
+  gap: clamp(5px, 1vw, 8px);
+  height: clamp(40px, 6vh, 64px);
+  padding: 0 clamp(14px, 2.5vw, 28px);
+  border-radius: 32px;
+  background: #e8003d;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: clamp(13px, 2vh, 18px);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.btnNext:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btnNext:not(:disabled):hover {
+  background: #c00032;
+}
+
+.btnNext svg {
+  width: clamp(14px, 2vh, 22px);
+  height: clamp(14px, 2vh, 22px);
+}
+
+.btnMenu {
+  width: clamp(40px, 6vh, 64px);
+  height: clamp(40px, 6vh, 64px);
+  border-radius: 50%;
+  background: #333;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.btnMenu:hover {
+  background: #444;
+}
+
+.btnMenu svg {
+  width: clamp(16px, 2.5vh, 22px);
+  height: clamp(16px, 2.5vh, 22px);
+}

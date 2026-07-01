@@ -1,0 +1,45 @@
+.panel {
+  background: #1a1a1a;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 28px 24px 16px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.content {
+  flex: 1;
+  overflow: hidden;
+}
+
+.counter {
+  font-size: clamp(11px, 1.5vh, 14px);
+  color: #888;
+  margin: 0 0 clamp(6px, 1vh, 10px);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: clamp(16px, 3.5vh, 36px);
+  font-weight: 900;
+  color: #e8003d;
+  margin: 0 0 clamp(8px, 1.5vh, 18px);
+  line-height: 1.15;
+}
+
+.description {
+  font-size: clamp(11px, 2vh, 18px);
+  line-height: 1.5;
+  color: #ffffff;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Mobile landscape — tighter padding */
+@media (max-height: 500px) and (orientation: landscape) {
+  .panel {
+    padding: clamp(8px, 2vh, 20px) clamp(10px, 2vw, 20px);
+  }
+}
